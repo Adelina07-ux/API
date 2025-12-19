@@ -1,0 +1,14 @@
+.block {
+  width: 400px;
+  height: 330px;
+  border: 2px solid black;
+  color: blue;
+  border-radius: 20px;
+  padding: 40px;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 50px;
+}
